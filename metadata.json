@@ -1,0 +1,6 @@
+{
+  "name": "Triunfo Sport",
+  "description": "Empresa líder en confección de ropa deportiva personalizada y de alta calidad para equipos, colegios, empresas y clubes deportivos en general.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
